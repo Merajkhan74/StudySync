@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme{
+   --font-family3: "Pacifico", cursive; 
+   --font-family2: "Roboto Condensed", sans-serif; 
+  --font-family: "Mulish", sans-serif;
+
+}
