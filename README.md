@@ -7,7 +7,8 @@ It is designed to provide a seamless learning experience with a clean, elegant, 
 
 ## 🚀 Live Preview
 
-The project runs locally on:
+The project runs Vercel on:
+https://vercel.com/md-meraj-khans-projects/study-sync
 
 
 ---
